@@ -1,66 +1,35 @@
-# Blind-Vesion
-### It is a summer training project to help the blind handle their money using computer vision technique.
-![gitHub](https://user-images.githubusercontent.com/91850794/184735876-78767aeb-c6d6-4a0a-851e-034111e65e91.png)
+# Blind Vision — Currency Recognition for the Blind
 
-### 1) Idea of the project:
-We worked on the Egyptian currencies to do the following:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-1- Help the blind by computer vision accompained with sound technique to distinguish among:
-  * 50-piasteres
-  * 1-pound 
-  * 5-pounds
-  * 10-pounds
-  * 20-pounds
-  * 50-pounds
-  * 100-pounds
-  * 200-pounds
- 
+A computer-vision summer-training project that helps blind users identify Egyptian banknotes and calculate their total money, with spoken feedback.
 
-2- Help the blind calculate their net amount of money they have.
+![Blind Vision](https://user-images.githubusercontent.com/91850794/184735876-78767aeb-c6d6-4a0a-851e-034111e65e91.png)
 
-_________________________________________________________________________________________________________________________________________
+## Features
 
-### 2) Language & Libraries used: 
-- Language:
+- Recognises Egyptian denominations: 50 piastres, 1, 5, 10, 20, 50, 100 and 200 pounds
+- Calculates the user's total amount of money
+- Speaks results aloud (gTTS + playsound) for accessibility
+- ORB feature detection with Brute-Force matching in OpenCV
 
-  * python
-  
-- Libraries:
+## Tech Stack
 
-  * openCV (Open Source Computer Vision Library)
-  * gtts (Google Text-to-Speech Library) 
-  * playsound (Python Libraries for playing audios)
-  * Numpy (Python Library deals with arrays & matrices)
-  * inflect (Python string transformation library to transform numbers to text)
-  * os (Python library to interact with the operating system)
+- Python · OpenCV · NumPy
+- gTTS · playsound · inflect
 
-_________________________________________________________________________________________________________________________________________
+## Getting Started
 
-### 3) Algorithms used:
+```bash
+pip install opencv-python numpy gTTS playsound inflect
+```
 
-* ORB (Oriented FAST and Rotated BRIEF) : an openCV built-in algorithm to help in object detection by extracting sets of keypoints and descriptors from the image.
-* BF (Brute Force): an openCV built-in algorithm to help in object recognition throug matching the descriptors of the two images and find the best match.
-_________________________________________________________________________________________________________________________________________
+> Note: this repository currently contains the project documentation and design; the training code was developed locally.
 
-### Team Members:
-- contributors:
-  * Ebrahim Sayedelahl
-  * Moaz Mostafa
-  * Mohamed Radwan
-  * Omar Allam
-  * Yahia Omar
-  * Ziad Helmy
+## Status
 
-- Supervisors:
-  * Eng / Aya Nagy 
-_________________________________________________________________________________________________________________________________________
+Summer training project (2022).
 
-### How to use the project:
-  1. Make sure to have one folder contais (images_folder & source_code_file)
-  2. Open the source code with a notebook-supported editor.
-  3. Run the first cell only once in order to load the audios.
-  3. Run the second cell "main project cell" as many times as you want.
-  4. After running:
-     - press "w" key on keyboard to read a currency. "press "w" at each time you read a new currency.
-     - press "q" to accumulate all currencies you have read and exit the running process.
-            Note: those keys (w,q) will be replaced with buttons at the corner of the mobile phone when the application is ready.
+---
+
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
