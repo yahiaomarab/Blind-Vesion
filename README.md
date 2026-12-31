@@ -4,32 +4,28 @@
 
 A computer-vision summer-training project that helps blind users identify Egyptian banknotes and calculate their total money, with spoken feedback.
 
-![Blind Vision](https://user-images.githubusercontent.com/91850794/184735876-78767aeb-c6d6-4a0a-851e-034111e65e91.png)
+![Blind Vision](https://user-images.githubusercontent.com/91850794/184735876-78767aeb-c6d6-4a0a-851e-034111e65e81.png)
 
-## Features
+## What it was designed to do
 
-- Recognises Egyptian denominations: 50 piastres, 1, 5, 10, 20, 50, 100 and 200 pounds
-- Calculates the user's total amount of money
-- Speaks results aloud (gTTS + playsound) for accessibility
+- Recognise Egyptian denominations: 50 piastres, 1, 5, 10, 20, 50, 100 and 200 pounds
+- Calculate the user's total amount of money
+- Speak results aloud (gTTS + playsound) for accessibility
 - ORB feature detection with Brute-Force matching in OpenCV
 
-## Tech Stack
+## Tech Stack (training project)
 
 - Python · OpenCV · NumPy
 - gTTS · playsound · inflect
 
-## Getting Started
+## Repository contents
 
-```bash
-pip install opencv-python numpy gTTS playsound inflect
-```
-
-> Note: this repository currently contains the project documentation and design; the training code was developed locally.
+> This repository contains only this documentation — the training code was developed locally and was never committed here, so there is nothing to install or run from this repo. It is kept as a record of the training project and its design.
 
 ## Status
 
-Summer training project (2022).
+Archived summer training project (2022), documentation only.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
